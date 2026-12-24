@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="714" height="882" viewBox="0 0 714 882" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Village Green two-bedroom floor plan">
+<defs><style>
+    .fp{fill:#FFFFFF}
+    .w{fill:none;stroke:#2C3E2D;stroke-width:7;stroke-linecap:butt}
+    .wo{fill:none;stroke:#2C3E2D;stroke-width:10;stroke-linecap:butt}
+    .d{fill:none;stroke:#7C9880;stroke-width:2.5;stroke-dasharray:5 6}
+    .arc{fill:none;stroke:#5E7D63;stroke-width:3}
+    .win{fill:none;stroke:#2C3E2D;stroke-width:2.5}
+    .st{fill:none;stroke:#2C3E2D;stroke-width:2.5}
+    .rm{fill:#22331F;font-family:'Helvetica Neue',Arial,sans-serif;font-size:25px;font-style:italic;text-anchor:middle}
+    .cl{fill:#4A5C4D;font-family:'Helvetica Neue',Arial,sans-serif;font-size:18px;font-style:italic;text-anchor:middle}
+    .sm{fill:#4A5C4D;font-family:'Helvetica Neue',Arial,sans-serif;font-size:14px;font-style:italic;text-anchor:middle}
+  </style></defs>
+<rect class="fp" x="22" y="14" width="662" height="854"/>
+<path class="w" d="M492,132 L684,132 M407,196 L380,196 L380,104 L492,104 L492,218 M473,196 L492,196 M22,285 L381,285 M492,319 L684,319 M380,409 L326,409 L326,428 M22,530 L380,530 L380,384 M585,530 L684,530 M608,715 L684,715 M326,507 L326,530 M492,295 L492,531 M608,530 L608,597 M608,688 L608,753 M608,833 L608,868"/>
+<path class="d" d="M376,17 V102 M384,17 V102 M376,201 V368 M384,201 V368 M488,216 V287 M496,216 V287 M604,606 V680 M612,606 V680 M604,762 V833 M612,762 V833 M497,529 H511 M497,537 H511 M519,529 H587 M519,537 H587"/>
+<path class="arc" d="M579,868 V795 M506,868 A73,73 0 0 1 579,795"/>
+<path class="d" d="M414,190.0 H471"/>
+<path class="d" d="M414,202.0 H471"/>
+<path class="d" d="M328.0,440 V503"/>
+<path class="st" d="M19.0,666 V749"/>
+<path class="st" d="M25.0,665 V722"/>
+<path class="st" d="M14,694.0 H20"/>
+<path class="wo" d="M22,14 H684 V868 H579 M506,868 H22 V753 M22,634 V14 H32"/>
+<text class="rm" x="200" y="150">Bedroom</text>
+<text class="rm" x="200" y="415">Bedroom</text>
+<text class="rm" x="592" y="235">Bathroom</text>
+<text class="rm" x="592" y="428">Kitchen</text>
+<text class="cl" x="438" y="392">Hallway</text>
+<text class="cl" x="438" y="158">Closet</text>
+<text class="cl" x="562" y="60">Closet</text>
+<text class="sm" x="352" y="474">Closet</text>
+<text class="rm" x="250" y="705">Living Room</text>
+<text class="sm" x="637" y="628">Closet</text>
+<text class="sm" x="637" y="798">Closet</text>
+</svg>
